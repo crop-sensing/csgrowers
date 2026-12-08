@@ -5,4 +5,3 @@ plotly
 supabase
 streamlit[auth]==1.56.0
 authlib==1.6.11
-time
